@@ -1,0 +1,1 @@
+The Student Grade Tracker is a basic Java program where you enter student names and their marks, and the program stores the data, calculates the average, highest, and lowest scores, and finally shows a summary report for each student. It works in a simple console window.
